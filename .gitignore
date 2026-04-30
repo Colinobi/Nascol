@@ -25,6 +25,7 @@ yarn-error.log*
 # Local env files
 .env*.local
 .env.local
+.env.example
 
 # Vercel
 .vercel
@@ -32,3 +33,4 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+.next
